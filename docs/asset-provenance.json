@@ -1,0 +1,66 @@
+[
+  {
+    "asset": "public/thumbnails/aqz-KE-bpKQ.jpg",
+    "source": "https://i.ytimg.com/vi/aqz-KE-bpKQ/hqdefault.jpg",
+    "title": "Big Buck Bunny 60fps 4K - Official Blender Foundation Short Film",
+    "creator": "Blender",
+    "provenance": "YouTube thumbnail returned by official oEmbed metadata, verified 2026-12-03. Original creator retains rights."
+  },
+  {
+    "asset": "public/thumbnails/eRsGyueVLvQ.jpg",
+    "source": "https://i.ytimg.com/vi/eRsGyueVLvQ/hqdefault.jpg",
+    "title": "Sintel - Open Movie by Blender Foundation",
+    "creator": "Blender",
+    "provenance": "YouTube thumbnail returned by official oEmbed metadata, verified 2026-12-03. Original creator retains rights."
+  },
+  {
+    "asset": "public/thumbnails/R6MlUcmOul8.jpg",
+    "source": "https://i.ytimg.com/vi/R6MlUcmOul8/hqdefault.jpg",
+    "title": "Tears of Steel - Blender VFX Open Movie",
+    "creator": "Blender",
+    "provenance": "YouTube thumbnail returned by official oEmbed metadata, verified 2026-12-03. Original creator retains rights."
+  },
+  {
+    "asset": "public/thumbnails/Tn6-PIqc4UM.jpg",
+    "source": "https://i.ytimg.com/vi/Tn6-PIqc4UM/hqdefault.jpg",
+    "title": "React in 100 Seconds",
+    "creator": "Fireship",
+    "provenance": "YouTube thumbnail returned by official oEmbed metadata, verified 2026-12-03. Original creator retains rights."
+  },
+  {
+    "asset": "public/thumbnails/DHjqpvDnNGE.jpg",
+    "source": "https://i.ytimg.com/vi/DHjqpvDnNGE/hqdefault.jpg",
+    "title": "JavaScript in 100 Seconds",
+    "creator": "Fireship",
+    "provenance": "YouTube thumbnail returned by official oEmbed metadata, verified 2026-12-03. Original creator retains rights."
+  },
+  {
+    "asset": "public/thumbnails/ENrzD9HAZK4.jpg",
+    "source": "https://i.ytimg.com/vi/ENrzD9HAZK4/hqdefault.jpg",
+    "title": "Node.js Ultimate Beginner\u2019s Guide in 7 Easy Steps",
+    "creator": "Fireship",
+    "provenance": "YouTube thumbnail returned by official oEmbed metadata, verified 2026-12-03. Original creator retains rights."
+  },
+  {
+    "asset": "public/thumbnails/RBSGKlAvoiM.jpg",
+    "source": "https://i.ytimg.com/vi/RBSGKlAvoiM/hqdefault.jpg",
+    "title": "Data Structures Easy to Advanced Course - Full Tutorial from a Google Engineer",
+    "creator": "freeCodeCamp.org",
+    "provenance": "YouTube thumbnail returned by official oEmbed metadata, verified 2026-12-03. Original creator retains rights."
+  },
+  {
+    "asset": "docs/screenshots/frame-mobile-scrolled.jpg",
+    "source": "http://127.0.0.1:3003/",
+    "provenance": "Actual browser viewport screenshot of running project, captured 2026-12-03; no generated UI mockup."
+  },
+  {
+    "asset": "docs/screenshots/frame-desktop.jpg",
+    "source": "http://127.0.0.1:3003/",
+    "provenance": "Actual browser viewport screenshot of running project, captured 2026-12-03; no generated UI mockup."
+  },
+  {
+    "asset": "docs/screenshots/frame-mobile.jpg",
+    "source": "http://127.0.0.1:3003/",
+    "provenance": "Actual browser viewport screenshot of running project, captured 2026-12-03; no generated UI mockup."
+  }
+]

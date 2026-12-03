@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T17:29:29.781924+00:00",
+  "title": "Design System: Frame",
+  "extensions": {
+    "breakpoints": [
+      {
+        "name": "mobile-max",
+        "value": "650px"
+      },
+      {
+        "name": "compact-max",
+        "value": "1150px"
+      },
+      {
+        "name": "wide-min",
+        "value": "1700px"
+      }
+    ],
+    "motion": [
+      {
+        "name": "thumbnail",
+        "value": "transform 0.3s ease-out",
+        "purpose": "Hover scale to 1.035."
+      },
+      {
+        "name": "play-reveal",
+        "value": "opacity 0.2s",
+        "purpose": "Hover or focus play indicator."
+      },
+      {
+        "name": "mobile-navigation",
+        "value": "transform 0.22s ease-out",
+        "purpose": "Slide the mobile rail; hidden while closed."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "none",
+        "purpose": "All transitions disabled; smooth scrolling becomes auto."
+      }
+    ],
+    "shadows": [],
+    "colorMeta": {
+      "bg": {
+        "displayName": "Bg",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.00257 145.47)",
+          "oklch(26.43% 0.00257 145.47)",
+          "oklch(37.86% 0.00257 145.47)",
+          "oklch(49.29% 0.00257 145.47)",
+          "oklch(60.71% 0.00257 145.47)",
+          "oklch(72.14% 0.00257 145.47)",
+          "oklch(83.57% 0.00257 145.47)",
+          "oklch(95.00% 0.00257 145.47)"
+        ]
+      },
+      "panel": {
+        "displayName": "Panel",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.00641 134.97)",
+          "oklch(26.43% 0.00641 134.97)",
+          "oklch(37.86% 0.00641 134.97)",
+          "oklch(49.29% 0.00641 134.97)",
+          "oklch(60.71% 0.00641 134.97)",
+          "oklch(72.14% 0.00641 134.97)",
+          "oklch(83.57% 0.00641 134.97)",
+          "oklch(95.00% 0.00641 134.97)"
+        ]
+      },
+      "line": {
+        "displayName": "Line",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.00966 132.59)",
+          "oklch(26.43% 0.00966 132.59)",
+          "oklch(37.86% 0.00966 132.59)",
+          "oklch(49.29% 0.00966 132.59)",
+          "oklch(60.71% 0.00966 132.59)",
+          "oklch(72.14% 0.00966 132.59)",
+          "oklch(83.57% 0.00966 132.59)",
+          "oklch(95.00% 0.00966 132.59)"
+        ]
+      },
+      "text": {
+        "displayName": "Text",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.00935 99.99)",
+          "oklch(26.43% 0.00935 99.99)",
+          "oklch(37.86% 0.00935 99.99)",
+          "oklch(49.29% 0.00935 99.99)",
+          "oklch(60.71% 0.00935 99.99)",
+          "oklch(72.14% 0.00935 99.99)",
+          "oklch(83.57% 0.00935 99.99)",
+          "oklch(95.00% 0.00935 99.99)"
+        ]
+      },
+      "muted": {
+        "displayName": "Muted",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.01350 126.44)",
+          "oklch(26.43% 0.01350 126.44)",
+          "oklch(37.86% 0.01350 126.44)",
+          "oklch(49.29% 0.01350 126.44)",
+          "oklch(60.71% 0.01350 126.44)",
+          "oklch(72.14% 0.01350 126.44)",
+          "oklch(83.57% 0.01350 126.44)",
+          "oklch(95.00% 0.01350 126.44)"
+        ]
+      },
+      "accent": {
+        "displayName": "Accent",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15.00% 0.12042 45.78)",
+          "oklch(26.43% 0.12042 45.78)",
+          "oklch(37.86% 0.12042 45.78)",
+          "oklch(49.29% 0.12042 45.78)",
+          "oklch(60.71% 0.12042 45.78)",
+          "oklch(72.14% 0.12042 45.78)",
+          "oklch(83.57% 0.12042 45.78)",
+          "oklch(95.00% 0.12042 45.78)"
+        ]
+      },
+      "active-nav": {
+        "displayName": "Active Nav",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.01275 93.87)",
+          "oklch(26.43% 0.01275 93.87)",
+          "oklch(37.86% 0.01275 93.87)",
+          "oklch(49.29% 0.01275 93.87)",
+          "oklch(60.71% 0.01275 93.87)",
+          "oklch(72.14% 0.01275 93.87)",
+          "oklch(83.57% 0.01275 93.87)",
+          "oklch(95.00% 0.01275 93.87)"
+        ]
+      },
+      "watch-paper": {
+        "displayName": "Watch Paper",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.02515 111.75)",
+          "oklch(26.43% 0.02515 111.75)",
+          "oklch(37.86% 0.02515 111.75)",
+          "oklch(49.29% 0.02515 111.75)",
+          "oklch(60.71% 0.02515 111.75)",
+          "oklch(72.14% 0.02515 111.75)",
+          "oklch(83.57% 0.02515 111.75)",
+          "oklch(95.00% 0.02515 111.75)"
+        ]
+      },
+      "watch-ink": {
+        "displayName": "Watch Ink",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.02213 139.44)",
+          "oklch(26.43% 0.02213 139.44)",
+          "oklch(37.86% 0.02213 139.44)",
+          "oklch(49.29% 0.02213 139.44)",
+          "oklch(60.71% 0.02213 139.44)",
+          "oklch(72.14% 0.02213 139.44)",
+          "oklch(83.57% 0.02213 139.44)",
+          "oklch(95.00% 0.02213 139.44)"
+        ]
+      },
+      "radar": {
+        "displayName": "Radar",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.00653 134.98)",
+          "oklch(26.43% 0.00653 134.98)",
+          "oklch(37.86% 0.00653 134.98)",
+          "oklch(49.29% 0.00653 134.98)",
+          "oklch(60.71% 0.00653 134.98)",
+          "oklch(72.14% 0.00653 134.98)",
+          "oklch(83.57% 0.00653 134.98)",
+          "oklch(95.00% 0.00653 134.98)"
+        ]
+      },
+      "toast": {
+        "displayName": "Toast",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.02482 133.49)",
+          "oklch(26.43% 0.02482 133.49)",
+          "oklch(37.86% 0.02482 133.49)",
+          "oklch(49.29% 0.02482 133.49)",
+          "oklch(60.71% 0.02482 133.49)",
+          "oklch(72.14% 0.02482 133.49)",
+          "oklch(83.57% 0.02482 133.49)",
+          "oklch(95.00% 0.02482 133.49)"
+        ]
+      }
+    },
+    "tonalRampNote": "Synthesized OKLCH lightness strips for panel exploration only; these are not implemented palette tokens. DESIGN.md frontmatter retains the source colors."
+  },
+  "components": [
+    {
+      "name": "Watch action",
+      "kind": "button",
+      "refersTo": "watch-action",
+      "description": "Light call to action shown inside the feature.",
+      "html": "<button class=\"ds-watch\">Watch film \u2197</button>",
+      "css": ".ds-watch{font:600 12px \"DM Sans\",sans-serif;background:var(--watch-paper,#f0f2df);color:#182016;padding:12px 16px;border:0;border-radius:5px;cursor:pointer}.ds-watch:focus-visible{outline:2px solid var(--accent,#f9a076);outline-offset:4px}"
+    },
+    {
+      "name": "Selected category",
+      "kind": "chip",
+      "refersTo": "filter-selected",
+      "description": "Warm selected category control.",
+      "html": "<button class=\"ds-filter\" aria-pressed=\"true\">All</button>",
+      "css": ".ds-filter{font:12px \"DM Sans\",sans-serif;background:var(--text,#f1f0e9);color:#111;border:1px solid var(--text,#f1f0e9);padding:8px 17px;border-radius:6px;cursor:pointer}.ds-filter:focus-visible{outline:2px solid var(--accent,#f9a076);outline-offset:4px}"
+    },
+    {
+      "name": "Collection search",
+      "kind": "input",
+      "refersTo": "search",
+      "description": "Dark search field, labeled for assistive technology.",
+      "html": "<label class=\"ds-search\"><input aria-label=\"Search videos\" placeholder=\"Search the collection\"></label>",
+      "css": ".ds-search{display:flex;padding:11px 16px;background:var(--panel,#1c1e1b);border:1px solid var(--line,#30332e);border-radius:8px}.ds-search input{font:14px \"DM Sans\",sans-serif;background:none;border:0;color:var(--text,#f1f0e9);width:100%;min-width:0}.ds-search input::placeholder{color:var(--muted,#a6aaa1)}.ds-search input:focus-visible{outline:2px solid var(--accent,#f9a076);outline-offset:4px}"
+    },
+    {
+      "name": "Active library navigation",
+      "kind": "nav",
+      "refersTo": "nav-active",
+      "description": "Selected library destination.",
+      "html": "<nav aria-label=\"Library\"><button class=\"ds-nav\">Discover</button></nav>",
+      "css": ".ds-nav{font:14px \"DM Sans\",sans-serif;padding:13px 15px;border:0;border-radius:7px;background:#2b2922;color:var(--accent,#f9a076);text-align:left;width:100%;cursor:pointer}.ds-nav:hover{background:var(--panel,#1c1e1b)}.ds-nav:focus-visible{outline:2px solid var(--accent,#f9a076);outline-offset:4px}"
+    },
+    {
+      "name": "Watch actions",
+      "kind": "button",
+      "description": "Panel action with a pressed local-save state.",
+      "html": "<button class=\"ds-save\" aria-pressed=\"true\">Saved</button>",
+      "css": ".ds-save{font:12px \"DM Sans\",sans-serif;border:0;background:var(--panel,#1c1e1b);color:var(--accent,#f9a076);padding:11px 13px;border-radius:6px;cursor:pointer}.ds-save:focus-visible{outline:2px solid var(--accent,#f9a076);outline-offset:4px}"
+    },
+    {
+      "name": "Video card copy",
+      "kind": "card",
+      "description": "Flat text portion beneath the thumbnail, using verified catalog copy.",
+      "html": "<article class=\"ds-card\"><button class=\"ds-title\">Sintel - Open Movie by Blender Foundation</button><a href=\"https://www.youtube.com/@BlenderOfficial\">Blender \u2197</a></article>",
+      "css": ".ds-card{padding-top:13px;display:grid;gap:8px;color:var(--text,#f1f0e9)}.ds-title{font:500 14px/1.5 \"DM Sans\",sans-serif;color:inherit;text-align:left;background:none;border:0;padding:0;cursor:pointer}.ds-title:hover{color:var(--accent,#f9a076)}.ds-card a{font:11px \"DM Sans\",sans-serif;color:var(--muted,#a6aaa1);text-decoration:none}.ds-title:focus-visible,.ds-card a:focus-visible{outline:2px solid var(--accent,#f9a076);outline-offset:4px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "A quiet editorial screening room",
+    "overview": "Warm charcoal surfaces hold real film imagery; peach marks selection and small actions. Manrope headings give the collection an editorial rhythm, while compact DM Sans controls support browsing. This records the implemented world in `src/frame/Frame.jsx` and `src/frame/frame.css`, not a seed or a finished-review verdict.",
+    "keyCharacteristics": [
+      "Image-led film discovery.",
+      "Warm dark panels and restrained peach accents.",
+      "Compact library navigation with persistent local lists."
+    ],
+    "rules": [],
+    "dos": [
+      "**Do** preserve the warm dark palette, image-led hierarchy and flat card treatment.",
+      "**Do** preserve keyboard focus, pressed states, reduced-motion behavior and the hidden closed mobile rail.",
+      "**Do** keep local-only behavior and curated collection limits visible in product copy."
+    ],
+    "donts": [
+      "**Don't** present local saves or likes as account-synced activity.",
+      "**Don't** invent live search, subscriptions, view counts or catalog entries.",
+      "**Don't** replace provenance-backed imagery with uncredited assets; consult `docs/asset-provenance.json`."
+    ]
+  }
+}

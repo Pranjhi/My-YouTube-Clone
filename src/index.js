@@ -1,10 +1,8 @@
-export{default as Navbar}from './Navbar';
-export{default as Feed}from './Feed';
-export{default as ChannelDetail}from './ChannelDetail';
-export{default as SearchFeed}from './SearchFeed';
-export{default as VideoDetails}from './VideoDetails';
-export{default as SearchBar}from './SearchBar';
-export{default as Sidebar}from './Sidebar';
-export{default as Videos}from './Videos';
-export{default as VideoCard}from './VideoCard';
-export{default as ChannelCard}from './ChannelCard';
+import React from "react";
+import { createRoot } from "react-dom/client";
+import App from "./App";
+createRoot(document.getElementById("root")).render(
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>,
+);
